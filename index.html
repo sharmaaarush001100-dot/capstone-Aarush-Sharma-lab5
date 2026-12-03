@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopKart — Online Store | E-commerce Store UI</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html" aria-label="ShopKart home">ShopKart</a>
+<nav aria-label="Primary navigation">
+<ul class="nav-list">
+<li><a href="index.html">Home</a></li>
+<li><a href="#shop">Shop</a></li>
+<li><a href="#categories">Categories</a></li>
+<li><a href="#deals">Deals</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<form class="search-form" action="index.html" method="get">
+<label class="visually-hidden" for="search">Search products</label>
+<input type="search" id="search" name="search" placeholder="Search products">
+<button type="submit">Search</button>
+</form>
+<a class="cart-link" href="#product-detail">Cart (2)</a>
+</div>
+</header>
+<main id="main">
+<section class="hero" aria-label="Featured offer">
+<div class="hero-text">
+<p class="hero-tag">Big Sale — Up to 40% Off</p>
+<h1>Everything you need, in one place.</h1>
+<p>Shop headphones, watches, shoes and more from trusted brands, with fast delivery and easy returns.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#shop">Shop Now</a>
+<a class="btn btn-secondary" href="#deals">View Deals</a>
+</div>
+</div>
+<img class="hero-img" src="images/hero.svg" alt="Headphones and shopping boxes on offer" width="600" height="450">
+</section>
+<section class="categories" id="categories" aria-label="Shop by category">
+<h2>Shop by Category</h2>
+<ul class="category-list">
+<li><a href="#shop">Electronics</a><span>24 products</span></li>
+<li><a href="#shop">Fashion</a><span>18 products</span></li>
+<li><a href="#shop">Footwear</a><span>12 products</span></li>
+<li><a href="#shop">Accessories</a><span>15 products</span></li>
+<li><a href="#shop">Home</a><span>9 products</span></li>
+<li><a href="#shop">Sports</a><span>11 products</span></li>
+</ul>
+</section>
+<div class="shop-layout" id="shop">
+<aside class="filters" aria-label="Product filters">
+<h2>Filters</h2>
+<form action="index.html" method="get">
+<fieldset>
+<legend>Category</legend>
+<label><input type="checkbox" name="category" value="electronics"> Electronics</label>
+<label><input type="checkbox" name="category" value="fashion"> Fashion</label>
+<label><input type="checkbox" name="category" value="footwear"> Footwear</label>
+<label><input type="checkbox" name="category" value="accessories"> Accessories</label>
+</fieldset>
+<fieldset>
+<legend>Price</legend>
+<label><input type="radio" name="price" value="under-2000"> Under ₹2,000</label>
+<label><input type="radio" name="price" value="2000-5000"> ₹2,000 – ₹5,000</label>
+<label><input type="radio" name="price" value="above-5000"> Above ₹5,000</label>
+</fieldset>
+<fieldset>
+<legend>Brand</legend>
+<label><input type="checkbox" name="brand" value="soundpro"> SoundPro</label>
+<label><input type="checkbox" name="brand" value="urbanstep"> UrbanStep</label>
+<label><input type="checkbox" name="brand" value="techline"> TechLine</label>
+</fieldset>
+<fieldset>
+<legend>Rating</legend>
+<label><input type="checkbox" name="rating" value="4-plus"> 4 stars and above</label>
+<label><input type="checkbox" name="rating" value="3-plus"> 3 stars and above</label>
+</fieldset>
+<button type="submit">Apply Filters</button>
+<button type="reset">Clear All</button>
+</form>
+</aside>
+<section class="product-listing" aria-label="Product listing">
+<h2>All Products</h2>
+<p class="listing-note">Showing 8 products. Prices include GST. Free delivery on orders above ₹999.</p>
+<div class="product-grid">
+<article class="product-card">
+<img src="images/product-headphones.svg" alt="Black wireless over-ear headphones" width="600" height="450">
+<h3>Wireless Headphones</h3>
+<p class="product-category">Electronics — SoundPro</p>
+<p class="product-rating" aria-label="Rated 4.8 out of 5 stars">4.8 ★ (312)</p>
+<p class="product-price">₹2,499 <del>₹3,499</del> <span class="discount">29% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+<article class="product-card">
+<img src="images/product-watch.svg" alt="Black smart watch with blue screen" width="600" height="450">
+<h3>Smart Watch</h3>
+<p class="product-category">Electronics — TechLine</p>
+<p class="product-rating" aria-label="Rated 4.6 out of 5 stars">4.6 ★ (208)</p>
+<p class="product-price">₹3,999 <del>₹5,999</del> <span class="discount">33% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+<article class="product-card">
+<img src="images/product-sneakers.svg" alt="Red running shoes" width="600" height="450">
+<h3>Running Shoes</h3>
+<p class="product-category">Footwear — UrbanStep</p>
+<p class="product-rating" aria-label="Rated 4.7 out of 5 stars">4.7 ★ (154)</p>
+<p class="product-price">₹2,999 <del>₹4,299</del> <span class="discount">30% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+<article class="product-card">
+<img src="images/product-backpack.svg" alt="Purple travel backpack" width="600" height="450">
+<h3>Travel Backpack</h3>
+<p class="product-category">Accessories — UrbanStep</p>
+<p class="product-rating" aria-label="Rated 4.5 out of 5 stars">4.5 ★ (96)</p>
+<p class="product-price">₹1,799 <del>₹2,499</del> <span class="discount">28% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+<article class="product-card">
+<img src="images/product-sunglasses.svg" alt="Black sunglasses" width="600" height="450">
+<h3>Sunglasses</h3>
+<p class="product-category">Accessories — SoundPro</p>
+<p class="product-rating" aria-label="Rated 4.4 out of 5 stars">4.4 ★ (78)</p>
+<p class="product-price">₹1,299 <del>₹1,999</del> <span class="discount">35% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+<article class="product-card">
+<img src="images/product-keyboard.svg" alt="Black mechanical keyboard" width="600" height="450">
+<h3>Mechanical Keyboard</h3>
+<p class="product-category">Electronics — TechLine</p>
+<p class="product-rating" aria-label="Rated 4.9 out of 5 stars">4.9 ★ (421)</p>
+<p class="product-price">₹4,499 <del>₹6,499</del> <span class="discount">31% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+<article class="product-card">
+<img src="images/product-speaker.svg" alt="Black bluetooth speaker" width="600" height="450">
+<h3>Bluetooth Speaker</h3>
+<p class="product-category">Electronics — SoundPro</p>
+<p class="product-rating" aria-label="Rated 4.6 out of 5 stars">4.6 ★ (189)</p>
+<p class="product-price">₹1,999 <del>₹2,999</del> <span class="discount">33% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+<article class="product-card">
+<img src="images/product-camera.svg" alt="Black digital camera" width="600" height="450">
+<h3>Digital Camera</h3>
+<p class="product-category">Electronics — TechLine</p>
+<p class="product-rating" aria-label="Rated 4.7 out of 5 stars">4.7 ★ (132)</p>
+<p class="product-price">₹12,999 <del>₹16,999</del> <span class="discount">24% off</span></p>
+<a class="btn btn-primary" href="#product-detail">Add to Cart</a>
+</article>
+</div>
+</section>
+</div>
+<section class="product-detail" id="product-detail" aria-label="Product detail">
+<h2>Featured Product</h2>
+<div class="detail-layout">
+<img src="images/product-headphones.svg" alt="Black wireless over-ear headphones, featured product" width="600" height="450">
+<div class="detail-info">
+<p class="product-category">Electronics — SoundPro</p>
+<h3>Wireless Headphones — Noise Cancelling</h3>
+<p class="product-rating" aria-label="Rated 4.8 out of 5 stars">4.8 ★ (312 reviews)</p>
+<p class="product-price">₹2,499 <del>₹3,499</del> <span class="discount">29% off</span></p>
+<p>Over-ear wireless headphones with active noise cancelling, 40 hours of battery life, Bluetooth 5.3 and a built-in microphone for calls. Folds flat for travel and comes with a carry case.</p>
+<ul class="detail-list">
+<li>40 hours battery life</li>
+<li>Active noise cancelling</li>
+<li>Bluetooth 5.3</li>
+<li>1 year warranty</li>
+</ul>
+<form class="detail-form" action="index.html" method="get">
+<label for="quantity">Quantity</label>
+<input type="number" id="quantity" name="quantity" value="1" min="1" max="5">
+<label for="colour">Colour</label>
+<select id="colour" name="colour">
+<option value="black">Black</option>
+<option value="blue">Blue</option>
+<option value="white">White</option>
+</select>
+<button class="btn btn-primary" type="submit">Add to Cart</button>
+<button class="btn btn-secondary" type="submit">Buy Now</button>
+</form>
+<p class="delivery-note">Free delivery by Friday. Easy 7-day returns.</p>
+</div>
+</div>
+</section>
+<section class="deals" id="deals" aria-label="Deals of the day">
+<h2>Deals of the Day</h2>
+<div class="deals-grid">
+<article class="deal-card">
+<h3>Electronics Fest</h3>
+<p>Up to 40% off headphones, speakers and watches.</p>
+<a href="#shop">Shop Electronics</a>
+</article>
+<article class="deal-card">
+<h3>Fashion Weekend</h3>
+<p>Buy 2, get 1 free on selected shoes and bags.</p>
+<a href="#shop">Shop Fashion</a>
+</article>
+<article class="deal-card">
+<h3>Clearance Sale</h3>
+<p>Extra 10% off on clearance items. Limited stock.</p>
+<a href="#shop">Shop Clearance</a>
+</article>
+</div>
+</section>
+<section class="signup" id="contact" aria-label="Sign up for offers">
+<h2>Get Offers in Your Inbox</h2>
+<p>Sign up for new arrivals, price drops and member-only deals. No spam.</p>
+<form class="signup-form" action="index.html" method="get">
+<label for="signup-name">Full name</label>
+<input type="text" id="signup-name" name="name" placeholder="Your full name" required>
+<label for="signup-email">Email address</label>
+<input type="email" id="signup-email" name="email" placeholder="you@example.com" required>
+<label for="signup-message">What are you looking for?</label>
+<textarea id="signup-message" name="message" placeholder="Tell us what you want to buy" rows="4"></textarea>
+<button class="btn btn-primary" type="submit">Sign Up</button>
+</form>
+</section>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div>
+<h3>ShopKart</h3>
+<p>Online store by Aarush Sharma, B.Tech CSE, K.R. Mangalam University, Gurugram.</p>
+</div>
+<nav aria-label="Footer navigation">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#shop">Shop</a></li>
+<li><a href="#categories">Categories</a></li>
+<li><a href="#deals">Deals</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<div>
+<h3>Contact</h3>
+<address>
+Email: <a href="mailto:shopkart@example.com">shopkart@example.com</a><br>
+Phone: 8506860050<br>
+Gurugram, Haryana, India
+</address>
+<ul class="social-list">
+<li><a href="index.html" aria-label="ShopKart on Instagram">Instagram</a></li>
+<li><a href="index.html" aria-label="ShopKart on X">X</a></li>
+<li><a href="index.html" aria-label="ShopKart on Facebook">Facebook</a></li>
+</ul>
+</div>
+</div>
+<p class="copyright">© 2026 ShopKart. All rights reserved.</p>
+</footer>
+</body>
+</html>
